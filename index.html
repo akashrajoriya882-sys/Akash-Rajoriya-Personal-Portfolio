@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akash Rajoriya – Personal Portfolio</title>
+<meta name="description" content="Portfolio of Akash Rajoriya from Joura: computer operator, Excel, Canva design, AI and web creation.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader" aria-hidden="true"><b><span style="--i:0">A</span><span style="--i:1">K</span><span style="--i:2">A</span><span style="--i:3">S</span><span style="--i:4">H</span><span style="--i:5">.</span></b></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div id="glow" aria-hidden="true"></div>
+<header id="nav">
+  <a class="logo" href="#home">AKASH.</a>
+  <button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#tools">AI Tools</a><a href="#contact">Contact</a>
+    <a class="btn small" data-resume href="#">Resume</a>
+  </nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div>
+    <h1>Hi, I'm Akash Rajoriya</h1>
+    <p class="typing" aria-hidden="true"><span id="typed">Computer Operator</span></p>
+    <p class="role">Computer Operator | Excel Enthusiast | Canva Designer | AI &amp; Web Creator</p>
+    <p class="muted">I enjoy working with technology, creating digital designs, managing data, and building modern websites using AI-powered tools.</p>
+    <div class="actions">
+      <a class="btn" href="#projects">Explore My Work</a>
+      <a class="btn ghost" data-resume href="#">Download Resume</a>
+      <a class="btn ghost" href="#contact">Contact Me</a>
+    </div>
+  </div>
+  <i class="shape s1" data-speed="0.15"></i><i class="shape s2" data-speed="-0.1"></i>
+  <figure class="cell"><img src="assets/profile.svg" alt="Profile photo of Akash Rajoriya"></figure>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="stats">
+    <div><b data-count="1">1</b><span>year of work experience</span></div>
+    <div><b data-count="71" data-suffix="%">71%</b><span>Class 12th, 2024</span></div>
+    <div><b data-count="74" data-suffix="%">74%</b><span>Class 10th, 2022</span></div>
+  </div>
+  <div class="two">
+    <div class="muted">
+      <p>I am Akash Rajoriya, a technology enthusiast with practical experience in computer operations, MS Office, data management, Canva designing, and AI-powered creative tools.</p>
+      <p>I have worked as a Computer Operator at Kids Zone Public School, where I handled computer-related tasks, school documentation, data management, and digital records.</p>
+      <p>I am continuously improving my technical skills and exploring modern AI tools to create websites, graphics, banners, posters, and other digital projects.</p>
+      <p>My goal is to grow professionally and work on meaningful digital and technology-based projects.</p>
+    </div>
+    <dl class="card">
+      <dt>Education</dt><dd>BCA (2024–2027), pursuing</dd>
+      <dt>Work experience</dt><dd>1 year, Computer Operator</dd>
+      <dt>Location</dt><dd>Joura, Madhya Pradesh, India</dd>
+      <dt>Career interests</dt><dd>Office operations, data, design and web projects</dd>
+      <dt>Languages</dt><dd>Hindi, Basic English</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="skills"><h2>Skills</h2><div class="grid" id="skillGrid"></div></section>
+
+<section id="experience">
+  <h2>Professional Experience</h2>
+  <article class="timeline">
+    <h3>Computer Operator</h3>
+    <p class="teal">Kids Zone Public School, Joura · 1 Year</p>
+    <ul><li>Computer operations and daily office tasks</li><li>MS Word documentation</li><li>MS Excel data management</li><li>School records management</li><li>Preparing and formatting documents</li><li>Maintaining digital information</li></ul>
+  </article>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <p class="muted">These are sample placeholders until actual work is added.</p>
+  <div class="grid" id="projectGrid"></div>
+</section>
+
+<section id="tools">
+  <h2>AI Tools I Work With</h2>
+  <div class="grid">
+    <article class="card"><span class="icon">✦</span><h3>ChatGPT</h3><p>AI-assisted content creation, ideas, and problem-solving.</p></article>
+    <article class="card"><span class="icon">◈</span><h3>Google Gemini</h3><p>AI-assisted research and creative workflows.</p></article>
+    <article class="card"><span class="icon">⌘</span><h3>Claude</h3><p>Website creation, coding assistance, and content generation.</p></article>
+    <article class="card"><span class="icon">✎</span><h3>Canva</h3><p>Graphic design, banners, posters, and social media creatives.</p></article>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="timeline"><h3>BCA <small class="tag">Currently pursuing</small></h3><p class="muted">Shrimant Madhavrao Scindia Govt. Model Science College, Gwalior · 2024–2027</p></div>
+  <div class="timeline"><h3>Class 12th</h3><p class="muted">71% · 2024</p></div>
+  <div class="timeline"><h3>Class 10th</h3><p class="muted">74% · 2022</p></div>
+</section>
+
+<section id="contact">
+  <h2>Let's Connect</h2>
+  <p class="muted">Have a project, collaboration idea, or professional opportunity? Feel free to connect with me.</p>
+  <div class="two">
+    <div><p>Email: <a id="emailLink" href="#contact">Add your email</a></p><p>Location: Joura, Madhya Pradesh, India</p></div>
+    <form id="form">
+      <label>Name<input name="name" required></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Subject<input name="subject" required></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <button class="btn">Open in email app</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <strong>Akash Rajoriya</strong>
+  <p class="muted">Data, design and the web, done with care.</p>
+  <p><a href="#about">About</a> <a href="#projects">Projects</a> <a href="#contact">Contact</a></p>
+  <p id="socials"></p>
+  <p class="muted">© <span id="year"></span> Akash Rajoriya</p>
+</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
